@@ -213,7 +213,7 @@ La cadena de custodia es el registro cronológico e ininterrumpido de quién ha 
 | **Almacenamiento** | Copia de trabajo en repositorio forense cifrado y de solo lectura; original en caja precintada nº 1, armario de seguridad |
 
 | **Fecha y hora** | **Entrega de** | **Recibe** | **Motivo** | **Estado / hash verificado** |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | 16/11 13:05 | Responsable TI | Resp. ciberseguridad | Adquisición de la evidencia | Original intacto; hash calculado |
 | 16/11 15:30 | Resp. ciberseguridad | Analista forense | Análisis de la copia | Hash verificado: coincide |
 | 17/11 09:00 | Analista forense | Caja de seguridad | Custodia tras el análisis | Precintada, nº de precinto 0001 |
