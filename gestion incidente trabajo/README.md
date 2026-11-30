@@ -80,5 +80,5 @@ Ejemplo de uso:
 
 ## Notas
 
-- Los ficheros pesados o sensibles de las pruebas (`*.img`, `*.pcap`, claves `*.pem`, cifrados, `eicar*`) no se suben al repositorio (ver `.gitignore`).
+- Los ficheros pesados o sensibles de las pruebas (`*.img`, `*.pcap`, claves `*.pem`, cifrados, `eicar*`) no se suben al repositorio.
 - Limitaciones conocidas del laboratorio (licencia de evaluación, sin instantánea previa, sin Word, sin volcado de RAM): ver [`docs/entorno-laboratorio.md`](docs/entorno-laboratorio.md) y el apartado [8](informe/08-conclusiones.md).
