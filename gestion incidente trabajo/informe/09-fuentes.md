@@ -23,6 +23,6 @@
 - INCIBE e INCIBE-CERT: incibe.es. Línea de ayuda en ciberseguridad: 017.
 - CCN-CERT: ccn-cert.cni.es (guías CCN-STIC).
 - CERT-EU: cert.europa.eu. ENISA: enisa.europa.eu. FIRST: first.org. CISA: cisa.gov.
-- OpenSSL, Wireshark, Sysinternals (Sysmon, Autoruns, TCPView), FTK Imager, oletools, Kali Linux: documentación oficial de cada proyecto.
-- VirusTotal, AbuseIPDB, MXToolbox, urlscan.io, abuse.ch (Feodo Tracker, URLhaus): servicios web de OSINT.
+- OpenSSL, Wireshark, oletools, Kali Linux, Microsoft Defender y PowerShell: documentación oficial de cada proyecto.
+- VirusTotal, AbuseIPDB y MXToolbox: servicios web de OSINT utilizados en las pruebas.
 - **Fecha de consulta:** las webs de organismos (INCIBE-CERT, CCN-CERT, AEPD y CERT-EU) se consultaron el 23/11/2026; el resto de servicios web y herramientas, en noviembre de 2026.
