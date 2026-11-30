@@ -22,7 +22,7 @@ Relación de las capturas incluidas en el trabajo, con la máquina en la que se 
 | [3.3](../capturas/03-investigacion/3.3-analisis-estatico-eicar.png) | Análisis estático de la muestra EICAR (file, hash, exiftool) | VM-KALI |
 | [3.4](../capturas/03-investigacion/3.4-olevba.png) | Análisis con olevba (muestra EICAR) | VM-KALI |
 | [3.5](../capturas/03-investigacion/3.5-virustotal-hash.png) | Consulta del hash de EICAR en VirusTotal (búsqueda por hash) | ANFITRIÓN |
-| [3.6](../capturas/03-investigacion/3.6-conexion-proceso.png) | Relación conexión-proceso en el equipo (netstat/TCPView) | VM-WIN |
+| [3.6](../capturas/03-investigacion/3.6-conexion-proceso.png) | Relación conexión-proceso en el equipo (netstat/tasklist) | VM-WIN |
 | [3.7a](../capturas/03-investigacion/3.7a-wireshark-beacon.png) [3.7b](../capturas/03-investigacion/3.7b-wireshark-conversaciones.png) | Análisis de periodicidad y conversaciones en Wireshark | VM-KALI |
 | [3.8](../capturas/03-investigacion/3.8-sha256-linux.png) | SHA-256 en Linux y efecto avalancha | VM-KALI |
 | [3.9](../capturas/03-investigacion/3.9-sha256-windows.png) | SHA-256 en Windows: coincidencia con el hash de Linux | VM-WIN |
